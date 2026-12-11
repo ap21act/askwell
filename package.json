@@ -1,0 +1,22 @@
+{
+  "name": "askwell",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --if-present run dev",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "lint": "pnpm -r --if-present run lint",
+    "test": "pnpm -r --if-present run test",
+    "build": "pnpm -r --if-present run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "catalog:",
+    "eslint": "catalog:",
+    "globals": "catalog:",
+    "typescript": "catalog:",
+    "typescript-eslint": "catalog:"
+  }
+}

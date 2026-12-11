@@ -1,0 +1,17 @@
+{
+  "name": "@askwell/widget",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --watch",
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "eslint": "catalog:",
+    "typescript": "catalog:"
+  }
+}

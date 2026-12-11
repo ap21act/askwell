@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Placeholder tokens for Phase 0. The full token set (project.md §13) comes later. */
+@theme {
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
